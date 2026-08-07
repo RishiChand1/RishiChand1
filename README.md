@@ -11,7 +11,7 @@
 - 🤔 I’m looking for help with **System Design**  
 - 💬 Ask me about **C, Python, MySQL, Java**  
 - 😄 Pronouns: **He/Him**  
-- 📍 **Warangal, India**
+- 📍 **Hyderabad, India**
 
 ---
 
